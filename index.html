@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Time Zone - Luxury Watches</title>
+<style>
+    
+    body {
+        margin: 0;
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #0b044e, #111263);
+        color: #fff;
+        overflow-x: hidden;
+    }
+    header {
+        position: fixed;
+        width: 100%;
+        background: rgba(10, 3, 107, 0.85);
+        color: gold;
+        padding: 15px 20px;
+        text-align: center;
+        font-size: 1.4em;
+        font-weight: bold;
+        z-index: 1000;
+        letter-spacing: 3px;
+    }
+    /* Hero Slider */
+    .hero {
+        position: relative;
+        height: 100vh;
+        overflow: hidden;
+    }
+    .slide {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        background-size: cover;
+        background-position: center;
+        opacity: 0;
+        transition: opacity 1.5s ease-in-out;
+    }
+    .slide.active {
+        opacity: 1;
+    }
+    .hero-content {
+        position: absolute;
+        bottom: 20%;
+        left: 50%;
+        transform: translateX(-50%);
+        text-align: center;
+        color: gold;
+        animation: fadeUp 1.5s ease forwards;
+    }
+    .hero-title span {
+        display: inline-block;
+        opacity: 0;
+        transform: translateY(30px);
+        animation: letterFade 1s forwards;
+    }
+    @keyframes letterFade {
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    @keyframes fadeUp {
+        from {opacity: 0; transform: translate(-50%, 50px);}
+        to {opacity: 1; transform: translate(-50%, 0);}
+    }
+    /* Countdown */
+    .countdown {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin: 30px 0;
+    }
+    .time-box {
+        background: rgba(16, 4, 59, 0.8);
+        padding: 15px 25px;
+        border: 2px solid gold;
+        border-radius: 10px;
+        text-align: center;
+    }
+    .time-box span {
+        font-size: 2em;
+        display: block;
+        color: gold;
+    }
+    /* Product Section */
+    .products {
+        padding: 50px 20px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 30px;
+    }
+    .product-card {
+        background: #0c012b;
+        border: 2px solid transparent;
+        border-radius: 15px;
+        overflow: hidden;
+        transition: all 0.3s ease;
+    }
+    .product-card:hover {
+        border-color: gold;
+        transform: translateY(-10px);
+        box-shadow: 0 0 20px gold;
+    }
+    .product-card img {
+        width: 100%;
+        height: 280px;
+        object-fit: cover;
+    }
+    .product-info {
+        padding: 20px;
+    }
+    .product-info h3 {
+        color: gold;
+        margin-bottom: 10px;
+    }
+    .product-info p {
+        font-size: 0.9em;
+        color: #ccc;
+        margin-bottom: 15px;
+    }
+    .buy-btn {
+        display: inline-block;
+        padding: 10px 20px;
+        background: gold;
+        color: #000000;
+        font-weight: bold;
+        border-radius: 30px;
+        text-decoration: none;
+        transition: 0.3s;
+        box-shadow: 0 0 15px gold;
+    }
+    .buy-btn:hover {
+        background: #083568;
+        color: gold;
+        box-shadow: 0 0 25px gold;
+    }
+    /* Responsive */
+    @media (max-width: 768px) {
+        .hero-title {
+            font-size: 1.5em;
+        }
+        .product-card img {
+            height: 200px;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>Time Zone - Luxury Watches!</header>
+
+<section class="hero">
+    <div class="slide active" style="background-image: url('1600w-5lknm8eLUCM.webp');"></div>
+    <div class="slide" style="background-image: url('1600w-Hd9S0YppFyw.webp');"></div>
+    <div class="slide" style="background-image: url('1600w-SFF5ep8QOss.webp');"></div>
+    <div class="hero-content">
+        <h1 class="hero-title"></h1>
+    </div>
+</section>
+
+<section class="countdown-section">
+    <div class="countdown">
+        <div class="time-box"><span id="days">00</span>Days</div>
+        <div class="time-box"><span id="hours">00</span>Hours</div>
+        <div class="time-box"><span id="minutes">00</span>Minutes</div>
+        <div class="time-box"><span id="seconds">00</span>Seconds</div>
+    </div>
+</section>
+
+<section class="products">
+    <div class="product-card">
+        <img src= "01-32.webp""Watch 1">
+        <div class="product-info">
+            <h3>Luxury Stainless Steel Watches</h3>
+            <p>Poedagar 985 Green Dial Men Watch Green Dial Business Stainless Steel.</p>
+            <a href="https://wa.me/923700126231" class="buy-btn">Buy Now</a>
+        </div>
+    </div>
+    <div class="product-card">
+        <img src="MOBILE-BUY-CAMPAIGN@2x.jpg" alt="Watch 2">
+        <div class="product-info">
+            <h3>Classic Silvers Steel</h3>
+            <p>Premium Silver Stainless Steel Watch With Minimalist Design.</p>
+            <a href="https://wa.me/923700126231" class="buy-btn">Buy Now</a>
+        </div>
+    </div>
+    <div class="product-card">
+        <img src="Rolex-Oyster-Perpetual-2-1.-Audio.webp" alt="Watch 3">
+        <div class="product-info">
+            <h3>Rolex Green Dial Masterpiece</h3>
+            <p>Green Dial Rolex Oyster Perpetual.</p>
+            <a href="https://wa.me/923700126231" class="buy-btn">Buy Now</a>
+        </div>
+    </div>
+    <div class="product-card">
+        <img src= "watch-collection-longines-spirit-zulu-time-l3-812-4-63-6-1733404972-hero.webp"Watch 4">
+        <div class="product-info">
+            <h3>Longines Spirit Zulu Time – Automatic Chronometer</h3>
+            <p>The Longines Spirit Zulu Time is a luxury Swiss-made GMT watch combining elegance and functionality.</p>
+            <a href="https://wa.me/923700126231" class="buy-btn">Buy Now</a>
+        </div>
+    </div>
+    <div class="product-card">
+        <img src= "watch.avif"Watch 5">
+        <div class="product-info">
+            <h3>Patek Philippe – Black Dial Stainless Steel</h3>
+            <p>Experience the pinnacle of Swiss craftsmanship with the Patek Philippe Black Dial Stainless Steel timepiece.</p>
+            <a href="https://wa.me/923700126231" class="buy-btn">Buy Now</a>
+        </div>
+    </div>
+    <div class="product-card">
+        <img src= "m228239-0007.avif"Watch 6">
+        <div class="product-info">
+            <h3>Rolex </h3>
+            <p>Rolex Oyster Perpetual Day-Date 40mm</p>
+            <a href="https://wa.me/923700126231" class="buy-btn">Buy Now</a>
+        </div>
+    </div>
+    <div class="product-card">
+        <img src= "Hadeb759d6c474033a676e7bfe2d33e48e.webp"Watch 7>
+        <div class="product-info">
+            <h3>POEDAGAR</h3>
+            <p>POEDAGAR Men Watch Stainless Steel Top Quailty Luxury Push Button </p>
+            <a href="https://wa.me/923700126231" class="buy-btn">Buy Now</a>
+        </div>
+    </div>
+    <div class="product-card">
+        <img src= "Poedagar-Men-Watch-Luxury-Business-Quartz-Watches-Stainless-Stain-Strap-Sport-Chronograph-Men-39-s-Wristwatch-Waterproof-Luminous-Quartz-Wristwatches_7377e736-da3c-4991-80d2-e32d1ffc8ea3.39a950fcd8201e779d06ca5c6e77a4c3.webp"Watch 8">
+        <div class="product-info">
+            <h3>POEDAGAR</h3>
+            <p>POEDAGAR 973 Luxury Watch for Man Quartz Sports Men Watch </p>
+            <a href="https://wa.me/923700126231" class="buy-btn">Buy Now</a>
+        </div>
+    </div>
+    <div class="product-card">
+        <img src= "cbe73ee4e326ffb0fa47b9c6106eb8420629bcbc_original.jpeg"Watch 9">
+        <div class="product-info">
+            <h3>Leather Edition</h3>
+            <p>Luxury Men's Watch With Box Waterproof Luminous Men's Quartz Watches</p>
+            <a href="https://wa.me/923700126231" class="buy-btn">Buy Now</a>
+        </div>
+    </div>
+    <div class="product-card">
+        <img src= "2cd9728242724f28757552bb2046eb64c8e91654_original.jpeg"Watch 10">
+        <div class="product-info">
+            <h3>POEDAGAR</h3>
+            <p>New TOP Brand Luxury Men's Watch With Box Multi-functional Waterproof Luminous Men's Quartz Watches</p>
+            <a href="https://wa.me/923700126231" class="buy-btn">Buy Now</a>
+        </div>
+    </div>
+    <div class="product-card">
+        <img src= "1.jpg"Watch 11">
+        <div class="product-info">
+            <h3>OLEVS</h3>
+            <p>Mens Luxury Chronograph Quartz Watch with Leather Bangladesh Ubuy</p>
+            <a href="https://wa.me/923700126231" class="buy-btn">Buy Now</a>
+        </div>
+    </div>
+    <div class="product-card">
+        <img src= "2.jpg"Watch 12">
+        <div class="product-info">
+            <h3>LIGE</h3>
+            <p>Artificial Leather Chronograph Wrist Watch For Men</p>
+            <a href="https://wa.me/923700126231" class="buy-btn">Buy Now</a>
+        </div>
+    </div>
+    
+</section>
+
+<script>
+    // Hero Slider
+    let slides = document.querySelectorAll('.slide');
+    let currentSlide = 0;
+    setInterval(() => {
+        slides[currentSlide].classList.remove('active');
+        currentSlide = (currentSlide + 1) % slides.length;
+        slides[currentSlide].classList.add('active');
+    }, 4000);
+
+    // Hero Letter Animation
+    const title = "";
+    const heroTitle = document.querySelector('.hero-title');
+    heroTitle.innerHTML = title.split("").map((letter, i) =>
+        `<span style="animation-delay:${i * 0.05}s">${letter}</span>`
+    ).join("");
+
+    // Countdown Timer
+    const endDate = new Date().getTime() + (3 * 24 * 60 * 60 * 1000);
+    const updateCountdown = () => {
+        const now = new Date().getTime();
+        const distance = endDate - now;
+        if (distance < 0) return;
+        document.getElementById('days').innerText = Math.floor(distance / (1000*60*60*24));
+        document.getElementById('hours').innerText = Math.floor((distance % (1000*60*60*24))/(1000*60*60));
+        document.getElementById('minutes').innerText = Math.floor((distance % (1000*60*60))/(1000*60));
+        document.getElementById('seconds').innerText = Math.floor((distance % (1000*60))/1000);
+    };
+    setInterval(updateCountdown, 1000);
+    updateCountdown();
+</script>
+
+</body>
+</html>
